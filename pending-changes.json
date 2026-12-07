@@ -1101,7 +1101,25 @@
       "description": "",
       "url": "",
       "detected_at": "2026-12-02T09:01:00.464Z"
+    },
+    {
+      "type": "new_repo",
+      "owner": "jayden",
+      "github": "jaydenbarnescs-tech",
+      "repo": "cloq-outreach-dashboard",
+      "description": "",
+      "url": "",
+      "detected_at": "2026-12-07T02:30:58.664Z"
+    },
+    {
+      "type": "new_repo",
+      "owner": "jayden",
+      "github": "jaydenbarnescs-tech",
+      "repo": "mgc-link",
+      "description": "",
+      "url": "",
+      "detected_at": "2026-12-07T02:30:58.664Z"
     }
   ],
-  "last_scan": "2026-12-07T02:00:57.611Z"
+  "last_scan": "2026-12-07T02:30:58.664Z"
 }
