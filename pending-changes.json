@@ -1221,7 +1221,16 @@
       "description": "",
       "url": "",
       "detected_at": "2026-12-22T03:01:02.483Z"
+    },
+    {
+      "type": "new_repo",
+      "owner": "matsuo",
+      "github": "koko1056-inv",
+      "repo": "rew-gx-subsidy-mcp",
+      "description": "",
+      "url": "",
+      "detected_at": "2026-12-22T09:01:01.580Z"
     }
   ],
-  "last_scan": "2026-12-22T08:31:05.169Z"
+  "last_scan": "2026-12-22T09:01:01.580Z"
 }
