@@ -1293,7 +1293,16 @@
       "description": "3D banana peeled by a floating hand, tiny hand-weighted neural networks",
       "url": "",
       "detected_at": "2026-12-26T10:30:58.053Z"
+    },
+    {
+      "type": "new_repo",
+      "owner": "jayden",
+      "github": "jaydenbarnescs-tech",
+      "repo": "anamorphic-mgc",
+      "description": "",
+      "url": "",
+      "detected_at": "2026-12-30T05:31:00.476Z"
     }
   ],
-  "last_scan": "2026-12-30T05:00:58.719Z"
+  "last_scan": "2026-12-30T05:31:00.476Z"
 }
